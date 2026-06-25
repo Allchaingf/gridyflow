@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Gridy Flow uses the camera to photograph the ceiling and the services above it.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Gridy Flow attaches photos from your library to ceiling records and defect notes.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Gridy Flow can save exported ceiling images to your photo library.</string>
+</dict>
+</plist>

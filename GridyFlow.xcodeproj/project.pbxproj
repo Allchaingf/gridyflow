@@ -7,18 +7,52 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3A3827492FE6D83B00AB274E /* GridyFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3827482FE6D83B00AB274E /* GridyFlowApp.swift */; };
-		3A38274B2FE6D83B00AB274E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A38274A2FE6D83B00AB274E /* ContentView.swift */; };
-		3A38274D2FE6D83E00AB274E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A38274C2FE6D83E00AB274E /* Assets.xcassets */; };
-		3A3827502FE6D83E00AB274E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A38274F2FE6D83E00AB274E /* Preview Assets.xcassets */; };
+		220000000000000001 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000001 /* AppSettings.swift */; };
+		220000000000000002 /* CeilingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000002 /* CeilingStore.swift */; };
+		220000000000000003 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000003 /* DesignSystem.swift */; };
+		220000000000000004 /* GridEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000004 /* GridEngine.swift */; };
+		220000000000000005 /* GridTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000005 /* GridTab.swift */; };
+		220000000000000006 /* GridyFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000006 /* GridyFlowApp.swift */; };
+		220000000000000007 /* HangersTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000007 /* HangersTab.swift */; };
+		220000000000000008 /* LaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000008 /* LaunchView.swift */; };
+		220000000000000009 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000009 /* MainTabView.swift */; };
+		22000000000000000A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11000000000000000A /* Models.swift */; };
+		22000000000000000B /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11000000000000000B /* NotificationManager.swift */; };
+		22000000000000000C /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11000000000000000C /* OnboardingView.swift */; };
+		22000000000000000D /* PDFReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11000000000000000D /* PDFReport.swift */; };
+		22000000000000000E /* ReportsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11000000000000000E /* ReportsTab.swift */; };
+		22000000000000000F /* RoomsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11000000000000000F /* RoomsTab.swift */; };
+		220000000000000010 /* ScreenSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000010 /* ScreenSupport.swift */; };
+		220000000000000011 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000011 /* SharedComponents.swift */; };
+		220000000000000012 /* TilesTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110000000000000012 /* TilesTab.swift */; };
+		AAAA000000000000000000B1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAAA000000000000000000A1 /* Assets.xcassets */; };
+		AAAA000000000000000000B2 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAAA000000000000000000A2 /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		3A3827452FE6D83B00AB274E /* GridyFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GridyFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3A3827482FE6D83B00AB274E /* GridyFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridyFlowApp.swift; sourceTree = "<group>"; };
-		3A38274A2FE6D83B00AB274E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		3A38274C2FE6D83E00AB274E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		3A38274F2FE6D83E00AB274E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		AAAA000000000000000000C1 /* GridyFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GridyFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		110000000000000001 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppSettings.swift"; sourceTree = "<group>"; };
+		110000000000000002 /* CeilingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CeilingStore.swift"; sourceTree = "<group>"; };
+		110000000000000003 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesignSystem.swift"; sourceTree = "<group>"; };
+		110000000000000004 /* GridEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GridEngine.swift"; sourceTree = "<group>"; };
+		110000000000000005 /* GridTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GridTab.swift"; sourceTree = "<group>"; };
+		110000000000000006 /* GridyFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GridyFlowApp.swift"; sourceTree = "<group>"; };
+		110000000000000007 /* HangersTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HangersTab.swift"; sourceTree = "<group>"; };
+		110000000000000008 /* LaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LaunchView.swift"; sourceTree = "<group>"; };
+		110000000000000009 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainTabView.swift"; sourceTree = "<group>"; };
+		11000000000000000A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models.swift"; sourceTree = "<group>"; };
+		11000000000000000B /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationManager.swift"; sourceTree = "<group>"; };
+		11000000000000000C /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OnboardingView.swift"; sourceTree = "<group>"; };
+		11000000000000000D /* PDFReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PDFReport.swift"; sourceTree = "<group>"; };
+		11000000000000000E /* ReportsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReportsTab.swift"; sourceTree = "<group>"; };
+		11000000000000000F /* RoomsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomsTab.swift"; sourceTree = "<group>"; };
+		110000000000000010 /* ScreenSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScreenSupport.swift"; sourceTree = "<group>"; };
+		110000000000000011 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedComponents.swift"; sourceTree = "<group>"; };
+		110000000000000012 /* TilesTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilesTab.swift"; sourceTree = "<group>"; };
+		AAAA000000000000000000A1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AAAA000000000000000000A2 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		AAAA000000000000000000A3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AAAA000000000000000000A4 /* GridyFlow.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GridyFlow.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -43,7 +77,7 @@
 		3A3827462FE6D83B00AB274E /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3A3827452FE6D83B00AB274E /* GridyFlow.app */,
+				AAAA000000000000000000C1 /* GridyFlow.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -51,18 +85,36 @@
 		3A3827472FE6D83B00AB274E /* GridyFlow */ = {
 			isa = PBXGroup;
 			children = (
-				3A3827482FE6D83B00AB274E /* GridyFlowApp.swift */,
-				3A38274A2FE6D83B00AB274E /* ContentView.swift */,
-				3A38274C2FE6D83E00AB274E /* Assets.xcassets */,
-				3A38274E2FE6D83E00AB274E /* Preview Content */,
+				110000000000000001 /* AppSettings.swift */,
+				110000000000000002 /* CeilingStore.swift */,
+				110000000000000003 /* DesignSystem.swift */,
+				110000000000000004 /* GridEngine.swift */,
+				110000000000000005 /* GridTab.swift */,
+				110000000000000006 /* GridyFlowApp.swift */,
+				110000000000000007 /* HangersTab.swift */,
+				110000000000000008 /* LaunchView.swift */,
+				110000000000000009 /* MainTabView.swift */,
+				11000000000000000A /* Models.swift */,
+				11000000000000000B /* NotificationManager.swift */,
+				11000000000000000C /* OnboardingView.swift */,
+				11000000000000000D /* PDFReport.swift */,
+				11000000000000000E /* ReportsTab.swift */,
+				11000000000000000F /* RoomsTab.swift */,
+				110000000000000010 /* ScreenSupport.swift */,
+				110000000000000011 /* SharedComponents.swift */,
+				110000000000000012 /* TilesTab.swift */,
+				AAAA000000000000000000A1 /* Assets.xcassets */,
+				AAAA000000000000000000A3 /* Info.plist */,
+				AAAA000000000000000000A4 /* GridyFlow.entitlements */,
+				AAAA000000000000000000D1 /* Preview Content */,
 			);
 			path = GridyFlow;
 			sourceTree = "<group>";
 		};
-		3A38274E2FE6D83E00AB274E /* Preview Content */ = {
+		AAAA000000000000000000D1 /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
-				3A38274F2FE6D83E00AB274E /* Preview Assets.xcassets */,
+				AAAA000000000000000000A2 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
 			sourceTree = "<group>";
@@ -84,7 +136,7 @@
 			);
 			name = GridyFlow;
 			productName = GridyFlow;
-			productReference = 3A3827452FE6D83B00AB274E /* GridyFlow.app */;
+			productReference = AAAA000000000000000000C1 /* GridyFlow.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -125,8 +177,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A3827502FE6D83E00AB274E /* Preview Assets.xcassets in Resources */,
-				3A38274D2FE6D83E00AB274E /* Assets.xcassets in Resources */,
+				AAAA000000000000000000B2 /* Preview Assets.xcassets in Resources */,
+				AAAA000000000000000000B1 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -137,8 +189,24 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A38274B2FE6D83B00AB274E /* ContentView.swift in Sources */,
-				3A3827492FE6D83B00AB274E /* GridyFlowApp.swift in Sources */,
+				220000000000000001 /* AppSettings.swift in Sources */,
+				220000000000000002 /* CeilingStore.swift in Sources */,
+				220000000000000003 /* DesignSystem.swift in Sources */,
+				220000000000000004 /* GridEngine.swift in Sources */,
+				220000000000000005 /* GridTab.swift in Sources */,
+				220000000000000006 /* GridyFlowApp.swift in Sources */,
+				220000000000000007 /* HangersTab.swift in Sources */,
+				220000000000000008 /* LaunchView.swift in Sources */,
+				220000000000000009 /* MainTabView.swift in Sources */,
+				22000000000000000A /* Models.swift in Sources */,
+				22000000000000000B /* NotificationManager.swift in Sources */,
+				22000000000000000C /* OnboardingView.swift in Sources */,
+				22000000000000000D /* PDFReport.swift in Sources */,
+				22000000000000000E /* ReportsTab.swift in Sources */,
+				22000000000000000F /* RoomsTab.swift in Sources */,
+				220000000000000010 /* ScreenSupport.swift in Sources */,
+				220000000000000011 /* SharedComponents.swift in Sources */,
+				220000000000000012 /* TilesTab.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -150,33 +218,9 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -189,13 +233,7 @@
 					"DEBUG=1",
 					"$(inherited)",
 				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -210,46 +248,16 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -267,8 +275,10 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"GridyFlow/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GridyFlow/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -295,8 +305,10 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"GridyFlow/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GridyFlow/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
